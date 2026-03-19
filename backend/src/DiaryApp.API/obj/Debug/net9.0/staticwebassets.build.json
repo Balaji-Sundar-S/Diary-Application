@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "evGr9EhDxp3Ss2x38rawLk9L9lz/ettP2nyWmhIp8Rs=",
+  "Source": "DiaryApp.API",
+  "BasePath": "_content/DiaryApp.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

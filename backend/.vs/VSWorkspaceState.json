@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\DiaryApp.Application",
+    "\\src\\DiaryApp.Domain",
+    "\\src\\DiaryApp.Domain\\Entities",
+    "\\src\\DiaryApp.Infrastructure"
+  ],
+  "SelectedNode": "\\src\\DiaryApp.Domain\\Entities\\User.cs",
+  "PreviewInSolutionExplorer": false
+}

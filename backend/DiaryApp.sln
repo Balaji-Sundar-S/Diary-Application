@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{3965605B-A597-4980-94E8-4C16DD609A02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiaryApp.Domain", "src\DiaryApp.Domain\DiaryApp.Domain.csproj", "{565165E3-006B-4D20-BDAB-6A52D822B939}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiaryApp.Application", "src\DiaryApp.Application\DiaryApp.Application.csproj", "{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiaryApp.Infrastructure", "src\DiaryApp.Infrastructure\DiaryApp.Infrastructure.csproj", "{0B7BF931-23C5-4B43-902F-15233A655691}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiaryApp.API", "src\DiaryApp.API\DiaryApp.API.csproj", "{995976FF-2826-41C4-909B-FC6B53A3E1E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{ED25A588-0DA8-4628-B30B-0D92C058E60A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiaryApp.Unit", "tests\DiaryApp.Unit\DiaryApp.Unit.csproj", "{97609DC5-B1D4-4559-93D6-B97633A1298E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiaryApp.Integration", "tests\DiaryApp.Integration\DiaryApp.Integration.csproj", "{42017623-701F-4CF8-881D-CD240327B64A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{565165E3-006B-4D20-BDAB-6A52D822B939}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{565165E3-006B-4D20-BDAB-6A52D822B939}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{565165E3-006B-4D20-BDAB-6A52D822B939}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{565165E3-006B-4D20-BDAB-6A52D822B939}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B7BF931-23C5-4B43-902F-15233A655691}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B7BF931-23C5-4B43-902F-15233A655691}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B7BF931-23C5-4B43-902F-15233A655691}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B7BF931-23C5-4B43-902F-15233A655691}.Release|Any CPU.Build.0 = Release|Any CPU
+		{995976FF-2826-41C4-909B-FC6B53A3E1E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{995976FF-2826-41C4-909B-FC6B53A3E1E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{995976FF-2826-41C4-909B-FC6B53A3E1E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{995976FF-2826-41C4-909B-FC6B53A3E1E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97609DC5-B1D4-4559-93D6-B97633A1298E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97609DC5-B1D4-4559-93D6-B97633A1298E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97609DC5-B1D4-4559-93D6-B97633A1298E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97609DC5-B1D4-4559-93D6-B97633A1298E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42017623-701F-4CF8-881D-CD240327B64A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42017623-701F-4CF8-881D-CD240327B64A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42017623-701F-4CF8-881D-CD240327B64A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42017623-701F-4CF8-881D-CD240327B64A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{565165E3-006B-4D20-BDAB-6A52D822B939} = {3965605B-A597-4980-94E8-4C16DD609A02}
+		{E48C5229-41C6-42BA-B429-C7E46C6FE0E8} = {3965605B-A597-4980-94E8-4C16DD609A02}
+		{0B7BF931-23C5-4B43-902F-15233A655691} = {3965605B-A597-4980-94E8-4C16DD609A02}
+		{995976FF-2826-41C4-909B-FC6B53A3E1E8} = {3965605B-A597-4980-94E8-4C16DD609A02}
+		{97609DC5-B1D4-4559-93D6-B97633A1298E} = {ED25A588-0DA8-4628-B30B-0D92C058E60A}
+		{42017623-701F-4CF8-881D-CD240327B64A} = {ED25A588-0DA8-4628-B30B-0D92C058E60A}
+	EndGlobalSection
+EndGlobal

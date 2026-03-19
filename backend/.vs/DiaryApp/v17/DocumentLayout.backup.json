@@ -1,0 +1,853 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\diary-app\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|e:\\diary-app\\backend\\src\\diaryapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|solutionrelative:src\\diaryapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|e:\\diary-app\\backend\\src\\diaryapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|solutionrelative:src\\diaryapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|e:\\diary-app\\backend\\src\\diaryapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|solutionrelative:src\\diaryapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|e:\\diary-app\\backend\\src\\diaryapp.api\\controllers\\entriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|solutionrelative:src\\diaryapp.api\\controllers\\entriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|e:\\diary-app\\backend\\src\\diaryapp.api\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|solutionrelative:src\\diaryapp.api\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\searchentry\\searchentriesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\searchentry\\searchentriesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\searchentry\\searchentriesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\searchentry\\searchentriesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\getcalender\\getcalendarqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\getcalender\\getcalendarqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\getcalender\\getcalendarquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\getcalender\\getcalendarquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\commands\\deleteentry\\deleteentrycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\commands\\deleteentry\\deleteentrycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\commands\\deleteentry\\deleteentrycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\commands\\deleteentry\\deleteentrycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\commands\\updateentry\\updateentrycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\commands\\updateentry\\updateentrycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\commands\\updateentry\\updateentrycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\commands\\updateentry\\updateentrycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\commands\\updateentry\\updateentrycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\commands\\updateentry\\updateentrycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|e:\\diary-app\\backend\\src\\diaryapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|solutionrelative:src\\diaryapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|e:\\diary-app\\backend\\src\\diaryapp.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{995976FF-2826-41C4-909B-FC6B53A3E1E8}|src\\DiaryApp.API\\DiaryApp.API.csproj|solutionrelative:src\\diaryapp.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\persistence\\repositories\\entryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\persistence\\repositories\\entryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\persistence\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\persistence\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\services\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\services\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\persistence\\configurations\\diaryentryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\persistence\\configurations\\diaryentryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|e:\\diary-app\\backend\\src\\diaryapp.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7BF931-23C5-4B43-902F-15233A655691}|src\\DiaryApp.Infrastructure\\DiaryApp.Infrastructure.csproj|solutionrelative:src\\diaryapp.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\getentrybyid\\getentrybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\getentrybyid\\getentrybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\getentrybyid\\getentrybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\getentrybyid\\getentrybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\getentries\\getentriesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\getentries\\getentriesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\entries\\queries\\getentries\\getentriesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\entries\\queries\\getentries\\getentriesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\createentry\\createentrycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\createentry\\createentrycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\createentry\\createentrycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\createentry\\createentrycommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\createentry\\createentrycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\createentry\\createentrycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\login\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\login\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\login\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\login\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\register\\registercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\register\\registercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\register\\registercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\register\\registercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\auth\\commands\\register\\registercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\auth\\commands\\register\\registercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\common\\models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\common\\models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\common\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\common\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\common\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\common\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|e:\\diary-app\\backend\\src\\diaryapp.application\\common\\interfaces\\iencryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E48C5229-41C6-42BA-B429-C7E46C6FE0E8}|src\\DiaryApp.Application\\DiaryApp.Application.csproj|solutionrelative:src\\diaryapp.application\\common\\interfaces\\iencryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\interfaces\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\interfaces\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\interfaces\\ientryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\interfaces\\ientryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\entities\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\entities\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\entities\\diaryentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\entities\\diaryentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|e:\\diary-app\\backend\\src\\diaryapp.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565165E3-006B-4D20-BDAB-6A52D822B939}|src\\DiaryApp.Domain\\DiaryApp.Domain.csproj|solutionrelative:src\\diaryapp.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\DiaryApp.API\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\DiaryApp.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T03:57:05.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\DiaryApp.API\\appsettings.json",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.API\\appsettings.json",
+              "RelativeToolTip": "src\\DiaryApp.API\\appsettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T03:41:00.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SearchEntriesQuery.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQuery.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQuery.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQuery.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:58:14.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetCalendarQueryHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQueryHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQueryHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQueryHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:57:07.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Services\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.API\\Services\\CurrentUserService.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Services\\CurrentUserService.cs",
+              "RelativeToolTip": "src\\DiaryApp.API\\Services\\CurrentUserService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:48:02.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\DependencyInjection.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:48:59.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SearchEntriesQueryHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQueryHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQueryHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\SearchEntry\\SearchEntriesQueryHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:58:43.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.API\\Program.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Program.cs",
+              "RelativeToolTip": "src\\DiaryApp.API\\Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAYwG0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:44:38.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EntriesController.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Controllers\\EntriesController.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.API\\Controllers\\EntriesController.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Controllers\\EntriesController.cs",
+              "RelativeToolTip": "src\\DiaryApp.API\\Controllers\\EntriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:49:31.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetCalendarQuery.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQuery.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQuery.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQuery.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\GetCalender\\GetCalendarQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:56:11.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeleteEntryCommandHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommandHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommandHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommandHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:55:27.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeleteEntryCommand.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommand.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommand.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommand.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Commands\\DeleteEntry\\DeleteEntryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:54:57.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateEntryCommandHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandHandler.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:54:18.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateEntryCommandValidator.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandValidator.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandValidator.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommandValidator.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:53:52.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateEntryCommand.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommand.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommand.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommand.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Commands\\UpdateEntry\\UpdateEntryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:53:29.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.API\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\DiaryApp.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:48:51.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "src\\DiaryApp.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:46:56.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TagRepository.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\TagRepository.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\TagRepository.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\TagRepository.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\TagRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:04:10.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA1wCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:03:49.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAjwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:55:48.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Services\\JwtTokenService.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:55:26.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EncryptionService.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Services\\EncryptionService.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Services\\EncryptionService.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Services\\EncryptionService.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Services\\EncryptionService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:55:03.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EntryRepository.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\EntryRepository.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\EntryRepository.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\EntryRepository.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Persistence\\Repositories\\EntryRepository.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAjwEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:54:18.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DiaryEntryConfiguration.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\DiaryEntryConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\DiaryEntryConfiguration.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\DiaryEntryConfiguration.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\DiaryEntryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:53:35.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:52:54.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\DiaryApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:52:23.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GetEntryByIdQueryHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQueryHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQueryHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:48:27.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GetEntryByIdQuery.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQuery.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQuery.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntryById\\GetEntryByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:47:57.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GetEntriesQueryHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQueryHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQueryHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:47:08.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetEntriesQuery.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQuery.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQuery.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQuery.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Entries\\Queries\\GetEntries\\GetEntriesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:46:24.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CreateEntryCommandHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandHandler.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:45:14.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateEntryCommandValidator.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandValidator.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandValidator.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:44:34.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateEntryCommand.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommand.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommand.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommand.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\CreateEntry\\CreateEntryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:44:01.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoginCommandHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:43:10.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginCommand.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommand.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommand.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommand.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\Login\\LoginCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:42:49.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RegisterCommandHandler.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:41:24.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegisterCommandValidator.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandValidator.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandValidator.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:40:46.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RegisterCommand.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Auth\\Commands\\Register\\RegisterCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:40:09.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Models\\PagedResult.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Common\\Models\\PagedResult.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Models\\PagedResult.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Common\\Models\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:38:42.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ICurrentUserService.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:37:42.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Interfaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Common\\Interfaces\\ITokenService.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Interfaces\\ITokenService.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Common\\Interfaces\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:36:25.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IEncryptionService.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Interfaces\\IEncryptionService.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Application\\Common\\Interfaces\\IEncryptionService.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Application\\Common\\Interfaces\\IEncryptionService.cs",
+              "RelativeToolTip": "src\\DiaryApp.Application\\Common\\Interfaces\\IEncryptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:35:55.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:30:44.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ITagRepository.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\ITagRepository.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Interfaces\\ITagRepository.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\ITagRepository.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Interfaces\\ITagRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:29:58.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IEntryRepository.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\IEntryRepository.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Interfaces\\IEntryRepository.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\IEntryRepository.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Interfaces\\IEntryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:29:25.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:28:48.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Interfaces\\IRepository.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:28:12.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Attachment.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\Attachment.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Entities\\Attachment.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\Attachment.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Entities\\Attachment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:27:04.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\Tag.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Entities\\Tag.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\Tag.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Entities\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:25:58.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DiaryEntry.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\DiaryEntry.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Entities\\DiaryEntry.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\DiaryEntry.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Entities\\DiaryEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:25:22.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "src\\DiaryApp.Domain\\Entities\\User.cs",
+              "ToolTip": "E:\\diary-app\\backend\\src\\DiaryApp.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "src\\DiaryApp.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T16:13:08.792Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

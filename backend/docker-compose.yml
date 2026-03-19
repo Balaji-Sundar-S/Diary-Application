@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: diaryapp_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: diaryapp_dev
+      POSTGRES_USER: diary_user
+      POSTGRES_PASSWORD: diary_dev_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

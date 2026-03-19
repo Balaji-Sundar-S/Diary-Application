@@ -1,0 +1,15 @@
+E:\diary-app\backend\src\DiaryApp.Application\bin\Debug\net9.0\DiaryApp.Application.deps.json
+E:\diary-app\backend\src\DiaryApp.Application\bin\Debug\net9.0\DiaryApp.Application.dll
+E:\diary-app\backend\src\DiaryApp.Application\bin\Debug\net9.0\DiaryApp.Application.pdb
+E:\diary-app\backend\src\DiaryApp.Application\bin\Debug\net9.0\DiaryApp.Domain.dll
+E:\diary-app\backend\src\DiaryApp.Application\bin\Debug\net9.0\DiaryApp.Domain.pdb
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.Application.csproj.AssemblyReference.cache
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.Application.AssemblyInfoInputs.cache
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.Application.AssemblyInfo.cs
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.Application.csproj.CoreCompileInputs.cache
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.EB5D4322.Up2Date
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.Application.dll
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\refint\DiaryApp.Application.dll
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\DiaryApp.Application.pdb
+E:\diary-app\backend\src\DiaryApp.Application\obj\Debug\net9.0\ref\DiaryApp.Application.dll

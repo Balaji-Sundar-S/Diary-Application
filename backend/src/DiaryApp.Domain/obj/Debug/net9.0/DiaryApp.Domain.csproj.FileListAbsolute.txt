@@ -1,0 +1,11 @@
+E:\diary-app\backend\src\DiaryApp.Domain\bin\Debug\net9.0\DiaryApp.Domain.deps.json
+E:\diary-app\backend\src\DiaryApp.Domain\bin\Debug\net9.0\DiaryApp.Domain.dll
+E:\diary-app\backend\src\DiaryApp.Domain\bin\Debug\net9.0\DiaryApp.Domain.pdb
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\DiaryApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\DiaryApp.Domain.AssemblyInfoInputs.cache
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\DiaryApp.Domain.AssemblyInfo.cs
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\DiaryApp.Domain.csproj.CoreCompileInputs.cache
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\DiaryApp.Domain.dll
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\refint\DiaryApp.Domain.dll
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\DiaryApp.Domain.pdb
+E:\diary-app\backend\src\DiaryApp.Domain\obj\Debug\net9.0\ref\DiaryApp.Domain.dll
